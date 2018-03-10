@@ -23,7 +23,7 @@ do
                    spawn /usr/bin/ssh -o StrictHostKeyChecking=no -o ConnectTimeout=2 root@$ip
                      expect {
                           \"*assword\" {set timeout 6000; send \"$password\r\"; exp_continue ; }
-                          \"*# \" {send \"wget -O - --no-proxy http://dfs.m.inhuawei.com/dfs/download/admin/luban_agent.sh 2>/dev/null | /bin/sh -s 0.1.0\nexit\n\";}
+                          \"*# \" {send \"wget -O - --no-proxy http:// \nexit\n\";}
                           }
 
                      expect eof"
