@@ -1,2 +1,2 @@
 
-http://etrans1.huawei.com/valid.aspx?d=QEFaqAYhujiq6cgIMQ/NJMLWj/pdH5NvEHLmc+UJk0aBrJHl2ipWDz6LpxSbzclVuNarC4XyvbWxPsLNY4pDwmp3wdxba6JvI3U5lvm+HxMiQAyxigxvsNmgS38LE+JPtRhoOwdjAw4/l/c522nqFQuUIjQOiFoco78qSX5mTJEFRquB7H5dWpFB+T3CIinj4F6b5leREIjdrsk1p4x8/2/2cyyYW4Wp9M5xHIQNlHyI7WaLj4XW+w3QT41PFP/kVcI0Fc0aEDmvw18eVXvL82B8DL1sIgyNS6/xiE1sG57e12JsQBPc8Ka65OVt1Eh/rv5vLy3vfShynd47avBMVA==
+
