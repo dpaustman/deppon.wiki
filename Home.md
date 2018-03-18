@@ -4,7 +4,7 @@ dir=`pwd`
 FILE=`cat ${dir}/ip.txt`
 for i  in ${FILE}
 do
-ip=$(echo "$i" cut -d":" -f1)
+ip=$(echo "$i"| cut -d":" -f1)
 password=$(echo "$i"|cut -d":" -f2) 
 expect -c "
 
