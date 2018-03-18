@@ -1,15 +1,24 @@
-192.168.0.90:Huawei123@#
-192.168.0.103:Huawei12@#
-192.168.0.187:Huawei123@#
-192.168.0.106:Huawei12@#
-192.168.0.33:Huawei12@#
-192.168.0.110:Huawei12@#
-192.168.0.218:Huawei12@#
-192.168.0.140:Huawei12@#
-192.168.0.73:Huawei12@#
-192.168.0.92:Huawei12@#
-192.168.0.232:Huawei12@#
-192.168.0.70:Huawei12@#
-192.168.0.114:Huawei12@#
-192.168.0.205:Huawei12@#
+#!/bin/bash
+
+dir=`pwd`
+FILE=`cat ${dir}/ip.txt`
+for i  in ${FILE}
+do
+ip=$(echo "$i")
+password=D@#cvb5998 
+expect -c "
+
+spawn /usr/bin/ssh-copy-id -i /root/.ssh/id_rsa.pub root@$ip 
+
+    expect {
+
+        \"*yes/no*\" {send \"yes\r\";exp_continue}
+
+        \"*password*\" {send \"$password\r\";exp_continue}
+
+        \"*password*\" {send \"$password\r\";}
+}
+"
+done
+
 
