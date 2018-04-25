@@ -49,5 +49,7 @@ wait
 exec 4>&-
 exit 0
 
+Repoman用户：f3baf1fee61d45569e075e8d3c1f97ce
+流水线定时跑任务用户：43c54277d69e4762bb042713f7cfa73c
 
 
